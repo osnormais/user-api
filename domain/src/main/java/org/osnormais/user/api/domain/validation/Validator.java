@@ -1,5 +1,7 @@
 package org.osnormais.user.api.domain.validation;
 
+import org.osnormais.user.api.domain.validation.handler.ValidationHandler;
+
 public abstract class Validator {
 
     private final ValidationHandler handler;

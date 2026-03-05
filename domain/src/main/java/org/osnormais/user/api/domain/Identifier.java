@@ -3,7 +3,7 @@ package org.osnormais.user.api.domain;
 import java.util.Objects;
 
 import org.osnormais.user.api.domain.validation.ValidationError;
-import org.osnormais.user.api.domain.validation.ValidationHandler;
+import org.osnormais.user.api.domain.validation.handler.ValidationHandler;
 
 public abstract class Identifier<T> implements ValueObject {
 
